@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="assets/terminal.svg" alt="Arshad Rafi" width="640"/>
-
-<a href="https://arshadrafi.dev"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logoColor=f0f0f0" alt="Portfolio"/></a>
-<a href="https://github.com/Cigarfeine/KAGE-AGENT"><img src="https://img.shields.io/badge/KAGE--AGENT-000000?style=flat-square&logoColor=f0f0f0" alt="KAGE-AGENT"/></a>
-<a href="https://github.com/Cigarfeine/mnemosyne-prototype-"><img src="https://img.shields.io/badge/MNEMOSYNE-000000?style=flat-square&logoColor=f0f0f0" alt="Mnemosyne"/></a>
-
-</div>
+<a href="https://arshadrafi.dev"><img src="assets/terminal.svg" width="100%" alt="Arshad Rafi — BCA Honours, Kerala, India. AI, cybersecurity and scalable systems. Python, TypeScript, WSL2, Zsh, Gemini CLI, Codex CLI and Claude. Visit arshadrafi.dev."></a>
+<a href="https://github.com/Cigarfeine/KAGE-AGENT"><img src="assets/kage.svg" width="100%" alt="KAGE-AGENT — Dependency vulnerability triage"></a>
+<a href="https://github.com/Cigarfeine/mnemosyne-prototype-"><img src="assets/mnemosyne.svg" width="100%" alt="MNEMOSYNE — PDFs to knowledge graphs and quizzes"></a>

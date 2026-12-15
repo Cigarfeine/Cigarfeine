@@ -1,34 +1,88 @@
-<svg viewBox="0 0 800 468" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arshad Rafi — terminal profile">
-  <style>
-    .mono{font-family:ui-monospace,"SFMono-Regular","SF Mono",Menlo,Consolas,"Liberation Mono",monospace;}
-    .ch{opacity:0;animation:pop .01s steps(1) forwards;}
-    .out{opacity:0;animation:fadein .18s ease-out forwards;}
-    .cursor{animation:blink 1s steps(1) infinite;}
-    @keyframes pop{to{opacity:1}}
-    @keyframes fadein{to{opacity:1}}
-    @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-    @media (prefers-reduced-motion:reduce){
-      .ch,.out{animation:none;opacity:1}
-      .cursor{animation:blink 1s steps(1) infinite;opacity:1}
-    }
-  </style>
-
-  <rect x="0.5" y="0.5" width="799" height="467" fill="#000000" stroke="#262626"/>
-  <text class="mono" x="20" y="26" font-size="12" fill="#4d4d4d">zsh — arshad@cigarfeine</text>
-  <line x1="0" y1="40" x2="800" y2="40" stroke="#1a1a1a"/>
-
-  <text class="mono" x="20" y="70" font-size="15"><tspan fill="#7d8590">arshad@cigarfeine</tspan><tspan fill="#4d4d4d">:~$ </tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:0.250s">w</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:0.285s">h</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:0.320s">o</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:0.355s">a</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:0.390s">m</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:0.425s">i</tspan></text>
-  <text class="mono out" x="20" y="96" font-size="15" fill="#c9d1d9" style="animation-delay:0.560s">Arshad Rafi</text>
-  <text class="mono out" x="20" y="122" font-size="15" fill="#c9d1d9" style="animation-delay:0.660s">BCA Honours · AI, Cybersecurity, Scalable Systems</text>
-  <text class="mono out" x="20" y="148" font-size="15" fill="#c9d1d9" style="animation-delay:0.760s">Kerala, India</text>
-  <text class="mono" x="20" y="188" font-size="15"><tspan fill="#7d8590">arshad@cigarfeine</tspan><tspan fill="#4d4d4d">:~$ </tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.110s">l</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.145s">s</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.180s">&#160;</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.215s">p</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.250s">r</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.285s">o</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.320s">j</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.355s">e</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.390s">c</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.425s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.460s">s</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:1.495s">/</tspan></text>
-  <text class="mono out" x="20" y="214" font-size="15" style="animation-delay:1.630s"><tspan fill="#c9d1d9">KAGE-AGENT</tspan><tspan x="180" fill="#8b949e">security vulnerability triage agent</tspan></text>
-  <text class="mono out" x="20" y="240" font-size="15" style="animation-delay:1.730s"><tspan fill="#c9d1d9">MNEMOSYNE</tspan><tspan x="180" fill="#8b949e">AI-powered learning platform</tspan></text>
-  <text class="mono" x="20" y="280" font-size="15"><tspan fill="#7d8590">arshad@cigarfeine</tspan><tspan fill="#4d4d4d">:~$ </tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.080s">c</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.115s">a</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.150s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.185s">&#160;</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.220s">s</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.255s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.290s">a</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.325s">c</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.360s">k</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.395s">.</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.430s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.465s">x</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:2.500s">t</tspan></text>
-  <text class="mono out" x="20" y="306" font-size="15" fill="#c9d1d9" style="animation-delay:2.635s">Gemini CLI, Codex CLI, Claude</text>
-  <text class="mono out" x="20" y="332" font-size="15" fill="#c9d1d9" style="animation-delay:2.735s">Python · TypeScript · WSL2 + Zsh</text>
-  <text class="mono" x="20" y="372" font-size="15"><tspan fill="#7d8590">arshad@cigarfeine</tspan><tspan fill="#4d4d4d">:~$ </tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.085s">c</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.120s">a</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.155s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.190s">&#160;</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.225s">c</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.260s">o</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.295s">n</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.330s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.365s">a</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.400s">c</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.435s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.470s">.</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.505s">t</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.540s">x</tspan><tspan fill="#f0f0f0" class="ch" style="animation-delay:3.575s">t</tspan></text>
-  <text class="mono out" x="20" y="398" font-size="15" fill="#c9d1d9" style="animation-delay:3.710s">arshadrafi.dev</text>
-  <text class="mono" x="20" y="438" font-size="15"><tspan fill="#7d8590">arshad@cigarfeine</tspan><tspan fill="#4d4d4d">:~$</tspan></text>
-  <rect class="cursor" x="209" y="422" width="9" height="16" fill="#f0f0f0" opacity="0" style="animation-delay:4.010s"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392" role="img" aria-label="Arshad Rafi, Kerala, India. BCA Honours. AI, cybersecurity and scalable systems.">
+<style>
+text{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;fill:#f1f2f3}
+.dim{fill:#a5abb1}.name{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600;letter-spacing:-3.8px}
+</style>
+<rect width="920" height="392" fill="#08090a"/>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.orbit {animation:turn 36s linear infinite;transform-origin:730px 175px}
+.prompt tspan{animation:type .055s steps(1,end) backwards}
+.cursor{animation:blink .85s steps(1,end) 4}
+.pulse{animation:ping 3s ease-out infinite;transform-origin:809px 85px}
+}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes type{from{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes ping{0%{transform:scale(.45);opacity:.85}75%,100%{transform:scale(1.4);opacity:0}}
+</style>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".92" fill="#42464a"/></pattern>
+<linearGradient id="fade"><stop stop-color="#08090a"/><stop offset="1" stop-color="#08090a" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#dots)" d="M490 0H920V320H490z"/><path fill="url(#fade)" d="M490 0H637V320H490z"/>
+<g stroke="#65686b" stroke-width="1">
+<path d="M580 34h15m-7.5-7.5v15M866 34h15m-7.5-7.5v15M580 283h15m-7.5-7.5v15M866 283h15m-7.5-7.5v15"/>
+</g>
+<g transform="translate(0 -15)">
+<g class="orbit" fill="none" stroke="#e6e9eb" stroke-width="1.15">
+<ellipse cx="811.00" cy="175.00" rx="44" ry="72" transform="rotate(39.00 811.00 175.00)" opacity="0.92"/>
+<ellipse cx="809.73" cy="186.46" rx="44" ry="72" transform="rotate(47.18 809.73 186.46)" opacity="0.89"/>
+<ellipse cx="806.06" cy="197.33" rx="44" ry="72" transform="rotate(55.36 806.06 197.33)" opacity="0.82"/>
+<ellipse cx="800.41" cy="207.16" rx="44" ry="72" transform="rotate(63.55 800.41 207.16)" opacity="0.71"/>
+<ellipse cx="793.34" cy="215.70" rx="44" ry="72" transform="rotate(71.73 793.34 215.70)" opacity="0.59"/>
+<ellipse cx="785.39" cy="223.00" rx="44" ry="72" transform="rotate(79.91 785.39 223.00)" opacity="0.47"/>
+<ellipse cx="777.01" cy="229.26" rx="44" ry="72" transform="rotate(88.09 777.01 229.26)" opacity="0.39"/>
+<ellipse cx="768.41" cy="234.77" rx="44" ry="72" transform="rotate(96.27 768.41 234.77)" opacity="0.34"/>
+<ellipse cx="759.58" cy="239.77" rx="44" ry="72" transform="rotate(104.45 759.58 239.77)" opacity="0.35"/>
+<ellipse cx="750.35" cy="244.30" rx="44" ry="72" transform="rotate(112.64 750.35 244.30)" opacity="0.41"/>
+<ellipse cx="740.52" cy="248.17" rx="44" ry="72" transform="rotate(120.82 740.52 248.17)" opacity="0.51"/>
+<ellipse cx="730.00" cy="251.00" rx="44" ry="72" transform="rotate(129.00 730.00 251.00)" opacity="0.63"/>
+<ellipse cx="718.89" cy="252.28" rx="44" ry="72" transform="rotate(137.18 718.89 252.28)" opacity="0.75"/>
+<ellipse cx="707.52" cy="251.55" rx="44" ry="72" transform="rotate(145.36 707.52 251.55)" opacity="0.85"/>
+<ellipse cx="696.44" cy="248.50" rx="44" ry="72" transform="rotate(153.55 696.44 248.50)" opacity="0.91"/>
+<ellipse cx="686.24" cy="243.10" rx="44" ry="72" transform="rotate(161.73 686.24 243.10)" opacity="0.92"/>
+<ellipse cx="677.48" cy="235.62" rx="44" ry="72" transform="rotate(169.91 677.48 235.62)" opacity="0.87"/>
+<ellipse cx="670.52" cy="226.54" rx="44" ry="72" transform="rotate(178.09 670.52 226.54)" opacity="0.79"/>
+<ellipse cx="665.47" cy="216.47" rx="44" ry="72" transform="rotate(186.27 665.47 216.47)" opacity="0.67"/>
+<ellipse cx="662.15" cy="205.99" rx="44" ry="72" transform="rotate(194.45 662.15 205.99)" opacity="0.55"/>
+<ellipse cx="660.22" cy="195.49" rx="44" ry="72" transform="rotate(202.64 660.22 195.49)" opacity="0.44"/>
+<ellipse cx="659.28" cy="185.17" rx="44" ry="72" transform="rotate(210.82 659.28 185.17)" opacity="0.37"/>
+<ellipse cx="659.00" cy="175.00" rx="44" ry="72" transform="rotate(219.00 659.00 175.00)" opacity="0.34"/>
+<ellipse cx="659.28" cy="164.83" rx="44" ry="72" transform="rotate(227.18 659.28 164.83)" opacity="0.37"/>
+<ellipse cx="660.22" cy="154.51" rx="44" ry="72" transform="rotate(235.36 660.22 154.51)" opacity="0.44"/>
+<ellipse cx="662.15" cy="144.01" rx="44" ry="72" transform="rotate(243.55 662.15 144.01)" opacity="0.55"/>
+<ellipse cx="665.47" cy="133.53" rx="44" ry="72" transform="rotate(251.73 665.47 133.53)" opacity="0.67"/>
+<ellipse cx="670.52" cy="123.46" rx="44" ry="72" transform="rotate(259.91 670.52 123.46)" opacity="0.79"/>
+<ellipse cx="677.48" cy="114.38" rx="44" ry="72" transform="rotate(268.09 677.48 114.38)" opacity="0.87"/>
+<ellipse cx="686.24" cy="106.90" rx="44" ry="72" transform="rotate(276.27 686.24 106.90)" opacity="0.92"/>
+<ellipse cx="696.44" cy="101.50" rx="44" ry="72" transform="rotate(284.45 696.44 101.50)" opacity="0.91"/>
+<ellipse cx="707.52" cy="98.45" rx="44" ry="72" transform="rotate(292.64 707.52 98.45)" opacity="0.85"/>
+<ellipse cx="718.89" cy="97.72" rx="44" ry="72" transform="rotate(300.82 718.89 97.72)" opacity="0.75"/>
+<ellipse cx="730.00" cy="99.00" rx="44" ry="72" transform="rotate(309.00 730.00 99.00)" opacity="0.63"/>
+<ellipse cx="740.52" cy="101.83" rx="44" ry="72" transform="rotate(317.18 740.52 101.83)" opacity="0.51"/>
+<ellipse cx="750.35" cy="105.70" rx="44" ry="72" transform="rotate(325.36 750.35 105.70)" opacity="0.41"/>
+<ellipse cx="759.58" cy="110.23" rx="44" ry="72" transform="rotate(333.55 759.58 110.23)" opacity="0.35"/>
+<ellipse cx="768.41" cy="115.23" rx="44" ry="72" transform="rotate(341.73 768.41 115.23)" opacity="0.34"/>
+<ellipse cx="777.01" cy="120.74" rx="44" ry="72" transform="rotate(349.91 777.01 120.74)" opacity="0.39"/>
+<ellipse cx="785.39" cy="127.00" rx="44" ry="72" transform="rotate(358.09 785.39 127.00)" opacity="0.47"/>
+<ellipse cx="793.34" cy="134.30" rx="44" ry="72" transform="rotate(366.27 793.34 134.30)" opacity="0.59"/>
+<ellipse cx="800.41" cy="142.84" rx="44" ry="72" transform="rotate(374.45 800.41 142.84)" opacity="0.71"/>
+<ellipse cx="806.06" cy="152.67" rx="44" ry="72" transform="rotate(382.64 806.06 152.67)" opacity="0.82"/>
+<ellipse cx="809.73" cy="163.54" rx="44" ry="72" transform="rotate(390.82 809.73 163.54)" opacity="0.89"/>
+</g>
+<circle class="pulse" cx="809" cy="85" r="13" fill="none" stroke="#fa643c"/>
+<circle cx="809" cy="85" r="5.5" fill="#fa643c" stroke="#08090a" stroke-width="2"/>
+</g>
+<text x="36" y="53" font-size="19" class="dim">arshad@cigarfeine<tspan fill="#777e84">:~$</tspan></text>
+<text x="276" y="53" font-size="19" class="prompt"><tspan style="animation-delay:240ms">w</tspan><tspan style="animation-delay:315ms">h</tspan><tspan style="animation-delay:390ms">o</tspan><tspan style="animation-delay:465ms">a</tspan><tspan style="animation-delay:540ms">m</tspan><tspan style="animation-delay:615ms">i</tspan></text>
+<rect x="351" y="37" width="10" height="19" fill="#efefef" class="cursor"/>
+<text class="name" x="32" y="148" font-size="80">Arshad Rafi</text>
+<text x="36" y="195" font-size="21">BCA Honours<tspan fill="#73787c">  /  </tspan><tspan class="dim">Kerala, India</tspan></text>
+<text x="36" y="233" font-size="19" class="dim">AI, cybersecurity &amp; scalable systems</text>
+<text x="36" y="291" font-size="20">arshadrafi.dev</text>
+<path d="M218 290l13-13m-12 0h12v12" stroke="#f1f2f3" stroke-width="2" fill="none"/>
+<path d="M36 321H884" stroke="#34373a"/>
+<text x="36" y="365" font-size="17" class="dim">Python · TypeScript · WSL2 · Zsh</text>
+<text x="884" y="365" text-anchor="end" font-size="17" class="dim">Gemini CLI · Codex CLI · Claude</text>
 </svg>
